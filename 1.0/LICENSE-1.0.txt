@@ -116,6 +116,7 @@ If the copyright holder designates the Software under LicenseRef-EF-Silicon-1.0-
 If any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.
 
 The English (en-US) version of this License is the sole canonical and legally binding text. Any translation is provided for convenience only and has no legal effect in the event of a discrepancy.
+
 ---
 License of this license text: CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).
 You may replace <YEAR> and <COPYRIGHT HOLDER> when adopting this License for a work; no other modifications to the license text are permitted.

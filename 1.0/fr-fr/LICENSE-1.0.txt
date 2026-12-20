@@ -118,6 +118,7 @@ Si le titulaire des droits d'auteur désigne le Logiciel sous LicenseRef-EF-Sili
 Si une disposition quelconque de la présente Licence est jugée invalide ou inapplicable en vertu de la loi applicable, cette disposition sera limitée ou reformulée dans la stricte mesure nécessaire pour la rendre applicable, et les autres dispositions resteront pleinement en vigueur.
 
 La version anglaise (en-US) de la présente Licence est le seul texte canonique et juridiquement contraignant. Toute traduction est fournie uniquement à titre informatif et n'a aucun effet juridique en cas de divergence.
+
 ---
 Licence du présent texte de licence : CC-BY-ND-4.0 (https://creativecommons.org/licenses/by-nd/4.0/).
 Vous pouvez remplacer <ANNÉE> et <TITULAIRE DES DROITS D'AUTEUR> lors de l'adoption de la présente Licence pour une œuvre ; aucune autre modification du texte de la licence n'est autorisée.
