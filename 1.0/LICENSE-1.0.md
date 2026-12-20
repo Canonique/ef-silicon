@@ -112,7 +112,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIG
 
 ## 12. Future Versions, Severability, and Canonical Language
 
-If the copyright holder designates the Software under LicenseRef-EF-Silicon-1.0-or-later, You may, at Your option, follow the terms and conditions either of this Version 1.0 or of any later version published by the license steward.
+If the Software specifies that this Version 1.0 of this License "or any later version" applies to it, You may, at Your option, follow the terms and conditions either of this Version 1.0 or of any later version published by the license steward.
 
 If any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.
 

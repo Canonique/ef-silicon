@@ -2,7 +2,7 @@
 
 - URL canonique : https://storage.canonique.co/licenses/ef-silicon/1.0/LICENSE-1.0.txt
 
-> AVERTISSEMENT : Ce texte est une traduction officielle en français (fr-FR) fournie à titre informatif uniquement. La version anglaise (en-US) est le seul texte canonique et juridiquement contraignant en cas de divergence.
+> **AVERTISSEMENT : Ce texte est une traduction officielle en français (fr-FR) fournie à titre informatif uniquement. La version anglaise (en-US) est le seul texte canonique et juridiquement contraignant en cas de divergence.**
 
 `Copyright (c) <ANNÉE> <TITULAIRE DES DROITS D'AUTEUR>`
 
@@ -114,7 +114,7 @@ DANS TOUTE LA MESURE PERMISE PAR LA LOI APPLICABLE, LE TITULAIRE DES DROITS D'AU
 
 ## 12. Versions ultérieures, divisibilité et langue canonique
 
-Si le titulaire des droits d'auteur désigne le Logiciel sous LicenseRef-EF-Silicon-1.0-or-later, Vous pouvez, à Votre choix, suivre les termes et conditions soit de la présente Version 1.0, soit de toute version ultérieure publiée par le responsable de la licence.
+Si le Logiciel précise que la présente Version 1.0 de la présente Licence « ou toute version ultérieure » s'y applique, Vous pouvez, à Votre choix, suivre les termes et conditions soit de la présente Version 1.0, soit de toute version ultérieure publiée par le responsable de la licence.
 
 Si une disposition quelconque de la présente Licence est jugée invalide ou inapplicable en vertu de la loi applicable, cette disposition sera limitée ou reformulée dans la stricte mesure nécessaire pour la rendre applicable, et les autres dispositions resteront pleinement en vigueur.
 
