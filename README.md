@@ -13,3 +13,5 @@ Part of the **Elemental Formation (EF) Licenses**, published by Canonique as the
 | `fr-FR` (official translation) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | https://storage.canonique.co/licenses/ef-silicon/1.0/fr-fr/ |
 
 Each directory carries a `SHA256SUMS` file. See [README.fr.md](README.fr.md) for the French overview.
+
+The original `CC-BY-ND-4.0` files remain published and unchanged. Companion files (`LICENSE-<version>_License-PL.*`) with identical operative terms are provided in the same directories under [License-PL 1.0 or any later version](https://storage.canonique.co/licenses/license-pl/1.0/LICENSE-1.0.txt), with their digests included in `SHA256SUMS`.

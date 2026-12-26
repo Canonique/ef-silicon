@@ -13,3 +13,5 @@ Fait partie des **licences Elemental Formation (EF)**, publiées par Canonique e
 | `fr-FR` (traduction officielle) | `txt`, `md`, `rst`, `texi`, `tex`, `odt` | https://storage.canonique.co/licenses/ef-silicon/1.0/fr-fr/ |
 
 Chaque répertoire contient un fichier `SHA256SUMS`. Voir [README.md](README.md) pour la présentation en anglais.
+
+Les fichiers d'origine publiés sous `CC-BY-ND-4.0` demeurent inchangés. Des fichiers compagnons identiques (`LICENSE-<version>_License-PL.*`) publiés sous [License-PL 1.0 ou toute version ultérieure](https://storage.canonique.co/licenses/license-pl/1.0/LICENSE-1.0.txt) sont fournis dans les mêmes répertoires avec leurs empreintes dans `SHA256SUMS`.
